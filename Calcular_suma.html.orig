@@ -1,0 +1,155 @@
+
+<<<<<<< HEAD
+<!DOCTYPE html>
+=======
+!DOCTYPE html>
+>>>>>>> Division
+<html>
+<head>
+    <title>Operaciones con dos números</title>
+    <style>
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .content {
+            display: inline-block;
+            text-align: left;
+        }
+        .input-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .input-container label {
+            width: 150px;
+            margin-right: 10px;
+        }
+        .input-container input[type="text"] {
+            width: 150px;
+        }
+        /* Estilos para los botones */
+        .btn-suma {
+            background-color: green;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-resta {
+            background-color: red;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-multiplicacion {
+            background-color: blue;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+        }
+<<<<<<< HEAD
+=======
+        .btn-division {
+            background-color: orange;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+        }
+>>>>>>> Division
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="content">
+        <h2>Operaciones con dos números</h2>
+
+        <form>
+            <div class="input-container">
+                <label for="num1">Primer número:</label>
+                <input type="text" id="num1">
+            </div>
+            <div class="input-container">
+                <label for="num2">Segundo número:</label>
+                <input type="text" id="num2">
+            </div>
+            <input type="button" value="Calcular suma" class="btn-suma" onclick="calcularSuma()">
+            <input type="button" value="Calcular resta" class="btn-resta" onclick="calcularResta()">
+            <input type="button" value="Calcular multiplicación" class="btn-multiplicacion" onclick="calcularMultiplicacion()">
+<<<<<<< HEAD
+=======
+            <input type="button" value="Calcular división" class="btn-division" onclick="calcularDivision()">
+>>>>>>> Division
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+</div>
+
+<script>
+function obtenerValores() {
+    var num1 = parseFloat(document.getElementById("num1").value);
+    var num2 = parseFloat(document.getElementById("num2").value);
+    return { num1, num2 };
+}
+
+function calcularSuma() {
+    var { num1, num2 } = obtenerValores();
+    if (!isNaN(num1) && !isNaN(num2)) {
+        var suma = num1 + num2;
+        document.getElementById("resultado").innerHTML = "El resultado de la suma es: " + suma;
+    } else {
+        document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
+    }
+}
+
+function calcularResta() {
+    var { num1, num2 } = obtenerValores();
+    if (!isNaN(num1) && !isNaN(num2)) {
+        var resta = num1 - num2;
+        document.getElementById("resultado").innerHTML = "El resultado de la resta es: " + resta;
+    } else {
+        document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
+    }
+}
+
+function calcularMultiplicacion() {
+    var { num1, num2 } = obtenerValores();
+    if (!isNaN(num1) && !isNaN(num2)) {
+        var multiplicacion = num1 * num2;
+        document.getElementById("resultado").innerHTML = "El resultado de la multiplicación es: " + multiplicacion;
+    } else {
+<<<<<<< HEAD
+=======
+        document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
+    }
+}
+
+function calcularDivision() {
+    var { num1, num2 } = obtenerValores();
+    if (!isNaN(num1) && !isNaN(num2)) {
+        if (num2 !== 0) {
+            var division = num1 / num2;
+            document.getElementById("resultado").innerHTML = "El resultado de la división es: " + division;
+        } else {
+            document.getElementById("resultado").innerHTML = "No se puede dividir entre cero.";
+        }
+    } else {
+>>>>>>> Division
+        document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
+    }
+}
+</script>
+
+</body>
+</html>
+<<<<<<< HEAD
+=======
+
+
+
+>>>>>>> Division
